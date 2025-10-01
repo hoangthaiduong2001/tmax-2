@@ -1,0 +1,28 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  position: relative;
+}
+
+svg.leader-line > g {
+  pointer-events: auto !important;
+}
+
+.leader-line {
+  z-index: 1000;
+}
+
+.leader-line > g:hover {
+  cursor: pointer !important;
+}
+
+.leader-line > g:hover > use:first-of-type {
+  stroke: #0f1722 !important;
+}
+
+svg.leader-line > g:hover {
+  cursor: pointer !important;
+}

@@ -1,0 +1,36 @@
+import { TCommonHeaderMessageCreateDto } from '@/pages/demo/tableForm/type';
+
+export const initFormData: TCommonHeaderMessageCreateDto[] = [
+  {
+    sequence: 0,
+    level: 1,
+    physicalName: '1',
+    logicalName: '1',
+    fieldType: 'INCLUDE',
+    length: '',
+    decimalSize: '1',
+    defaultValue: '1',
+    comments: 'not',
+    arraySize: '1',
+    mask: '',
+    encryption: 'N',
+    include: '1',
+    properties: [],
+  },
+  {
+    sequence: 1,
+    level: 1,
+    physicalName: '',
+    logicalName: '',
+    fieldType: '',
+    length: '2',
+    decimalSize: '2',
+    defaultValue: '2',
+    comments: 'not',
+    arraySize: '1',
+    mask: '',
+    encryption: 'N',
+    include: '2',
+    properties: [],
+  },
+];

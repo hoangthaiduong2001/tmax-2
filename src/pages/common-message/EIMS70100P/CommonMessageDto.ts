@@ -1,0 +1,15 @@
+export type CommonMessageDto = {
+  column1: string;
+  column2: string;
+  column3: string;
+  column4?: string;
+  column5: string;
+  column6?: string;
+  column7: string;
+  column8: string;
+  column9: JSX.Element | string;
+  column10: string;
+  column11?: string;
+  column12: string;
+  column13?: string;
+};
